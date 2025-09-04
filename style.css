@@ -1,0 +1,64 @@
+body {
+    h1 {
+    font-family: 'Dancing Script', sans-serif; 
+    ;font-size: 60px;
+    }
+    font-family: 'sans-serif';
+    font-size: 22px;
+    background-color: #fff8f0;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  h1 {
+    color: rgb(8, 7, 15);
+  }
+  
+  button {
+    background-color: rgb(100, 95, 201);
+    border: none;
+    padding: 20px;
+    margin-top: 10px;
+  }
+
+  .imagem1{
+    flex: 0 0 200px; 
+    margin: 10px;
+    border: 1px solid  #ccc;
+    box-shadow: 2px 2px 6px 0px rgba (0, 0, 0, 0.3);
+    border-radius: 20px;
+}
+
+
+.imagem1 img{
+  max-width: 50%;
+  border-radius: 20px; 
+}
+
+.imagem1 .texto {
+  padding: 0 20px 20px;
+  text-align: justify;
+}
+
+.imagem1 .texto > button {
+  background-color: gray;
+  border: 10;
+  color: white;
+  padding: 10px;
+  width: 100%;
+}
+
+  
+  button:hover {
+    background-color: rgb(104, 86, 206);
+  }
+  
+  #confirmacao {
+    color: green;
+    font-weight: bold;
+  }
+
+
+
+    
+        
